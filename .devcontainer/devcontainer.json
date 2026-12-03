@@ -1,0 +1,8 @@
+{
+  "name": "Kali Linux",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "remoteUser": "kali",
+  "updateRemoteUserUID": true
+}
