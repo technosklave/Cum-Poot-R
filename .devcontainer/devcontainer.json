@@ -1,0 +1,17 @@
+{
+  "name": "Kali Linux",
+  "build": {
+    "dockerfile": "Dockerfile"
+  },
+  "remoteUser": "kali",
+  "updateRemoteUserUID": true,
+  "postStartCommand": "bash .devcontainer/start-desktop.sh",
+  "forwardPorts": [6080],
+  "portsAttributes": {
+    "6080": {
+      "label": "XFCE desktop (noVNC)",
+      "onAutoForward": "notify",
+      "visibility": "private"
+    }
+  }
+}
